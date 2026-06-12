@@ -1,0 +1,22 @@
+services:
+  db2_banco:
+    image: ibmcom/db2
+    container_name: db2_banco
+    privileged: true
+    restart: always
+    ports:
+      - "50000:50000"
+    environment:
+      - LICENSE=accept
+      - DB2INSTANCE=db2inst1
+      - DB2NODE=0
+      - DB2INSTOWNER=db2inst1
+      - TYPE=EXP
+      - DBNAME=BLUDB
+      - INSTANCE_PASSWORD=PasswordBancario2026
+    volumes:
+      - db2_banco_data:/database
+
+volumes:
+  db2_banco_data:
+

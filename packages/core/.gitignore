@@ -1,0 +1,13 @@
+bin/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+*.stackdump
+*.log
+.env
+.env.*
+!.env.example

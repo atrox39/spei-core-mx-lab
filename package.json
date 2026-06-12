@@ -1,0 +1,23 @@
+{
+  "name": "spei-core-mx-lab",
+  "private": true,
+  "version": "1.0.0",
+  "description": "SPEI Core MX Lab monorepo (Express backend + COBOL/C core + DB2 in Docker).",
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev --parallel",
+    "start": "turbo run start",
+    "migrate": "turbo run migrate --filter=core"
+  },
+  "packageManager": "pnpm@11.5.0",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.5.0",
+      "onFail": "download"
+    }
+  },
+  "devDependencies": {
+    "turbo": "^2.9.0"
+  }
+}
