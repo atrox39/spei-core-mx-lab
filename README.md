@@ -37,7 +37,16 @@ Este repo está organizado como **monorepo** con **pnpm workspaces** + **Turbore
 
 ### IBM DB2 Data Server Driver (Windows)
 
-Para que el puente C se conecte a DB2, necesitas el driver ODBC de IBM instalado en Windows. La forma rápida de validar que el driver y la conectividad están bien (sin pasar por el core) es usando `db2cli.exe`:
+Para que el puente C se conecte a DB2, necesitas el driver ODBC de IBM instalado en Windows.
+
+Antes de intentar la validación, ejecuta el setup del driver:
+
+```powershell
+cd "C:\Program Files\IBM\IBM DATA SERVER DRIVER\bin"
+.\db2cli.exe install -setup
+```
+
+Después, valida que el driver y la conectividad estén bien (sin pasar por el core) usando `db2cli.exe`:
 
 ```powershell
 cd "C:\Program Files\IBM\IBM DATA SERVER DRIVER\bin"
